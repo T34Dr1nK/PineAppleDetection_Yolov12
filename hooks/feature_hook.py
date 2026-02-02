@@ -6,3 +6,7 @@ def hook_fn(name):
         FEATURES[name] = output.detach().cpu()
 
     return hook
+
+
+def clear_features():
+    FEATURES.clear()
