@@ -1,0 +1,5 @@
+input_size: 320
+batch_size: 1
+channels: [32, 64, 128]
+depth: [1, 2, 2]
+ripeness_classes: 4
