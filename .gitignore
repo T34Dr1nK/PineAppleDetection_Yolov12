@@ -136,3 +136,8 @@ dist
 .pnp.*
 output.json
 *.pdf
+
+#Add For this project
+
+script/*
+data/sample/pineapple_*
